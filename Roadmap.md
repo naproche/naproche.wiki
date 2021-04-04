@@ -1,7 +1,6 @@
 # Future work on refactor-backend
 
 Various tasks:
- - merge master into here
  - integrate with PIDE again
  - get all examples to run
 
