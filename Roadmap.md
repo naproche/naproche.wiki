@@ -4,27 +4,6 @@ Various tasks:
  - integrate with PIDE again
  - get all examples to run
 
-## Better type checking
-
-The code currently uses a very basic form of type checking that essentially assumes that all variables
-are given a type (because we get that from the Naproche parsing). But it would be much nicer if this was done
-using a known type checking algorithm like Hindley-Milner.
-
-The choice of type checking algorithm is somewhat constrained by the fact, that we need to support overloading
-of functions (see the prime_no_square example) and it would be nice to support the automatic coercion system
-in the future as well. The most promising work in this direction seems to be [A Second Look at Overloading](http://citeseerx.ist.psu.edu/viewdoc/download?doi=10.1.1.27.2072&rep=rep1&type=pdf).
-It supports automatic inference of overloaded functions as long as the type signatures of these functions are different in the input types.
-While it was initially of less interest for programmers due to its inability to support functions like `read :: String -> a` or `mempty :: a`,
-it should be of interest to mathematicians since these kinds of functions appear less often (or not at all?) in mathematics.
-Extending this to use automatic Coercions might be possible but should be considered a research topic.
-
-Required knowledge for implementing the algorithm:
-  - Derivation calculus as taught in "Einführung in die Mathematische Logik".
-  - Haskell: general programming skill (recursion, datatypes) as in Learn you a Haskell.
-
-Required knowledge for integration in Naproche:
-  - Good knowledge about the internal datastructures of Naproche-SAD
-  - Advanced Haskell: Error reporting, monads
 
 ## Using modules to support "Little Theories"
 
