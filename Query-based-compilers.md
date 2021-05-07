@@ -5,7 +5,7 @@ There are two cases for query-based compilers:
     of type checking, we can potentially in a LSP context check only the block where the user changed stuff and
     then we will get pretty good performance.
 
- 2. LSP in general seems to require lots of query-based stuff.
+ 2. LSP in general seems to require lots of query-based stuff. See https://github.com/haskell/lsp
 
 Interesting approaches:
   - [Salsa](https://salsa-rs.github.io/salsa/videos.html) based on the rust type-checker
