@@ -5,3 +5,7 @@ Assume f was introduced as a function that maps sets to sets. Then saying `x \in
 
  - See [Tabled Typeclass Resolution](https://arxiv.org/abs/2001.04301)
  - How do we turn typeclass-based typings (`isSet`) back into types for exporting?
+
+# Error slices 
+
+A paper I found by chance, that seems very promising [Type error slicing in implicitly typed higher-order languages](https://www.sciencedirect.com/science/article/pii/S016764230400005X). This could be really nice in a natural language context.
