@@ -1,4 +1,5 @@
-On this page weyou find give a list of conventions that are expected to be met when files or directories in the Naproche repository are created or renamed.
+On this page you find a list of conventions that the files and directories in the Naproche repository are expected to follow.
+In particular, these conventions guarantee that the file and directory names in the Naproche repository are both POSIX and Microsoft Windows compatible.
 
 
 # Preliminary Definitions
