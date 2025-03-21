@@ -4,26 +4,19 @@ On this page you find information about the Haskell setup that is required/recom
 
 # Learning Haskell
 
-There are many textbooks and tutorials about Haskell freely available on the web.
-See e.g. <https://wiki.haskell.org/Tutorials> for an overview.
+There are many textbooks and tutorials about Haskell freely available on the web. See e.g. <https://www.haskell.org/documentation/> for an overview.
 
 
-# GHCup
+# Basic Setup
 
-[*GHCup*][ghcup] is a tool for managing your Haskell infrastructure.
-It allows to easily install, manage and update the components of your Haskell toolchain.
-Though it is not necessary to use GHCup for those tasks, it can make your life a lot easier.
+Make sure, you set up Naproche according to the instructions given at <https://github.com/naproche/naproche/blob/master/README.md>.
 
-See <https://www.haskell.org/ghcup/install/> for installation instructions.
+If you just want to build Naproche from its sources code and run it without getting involved in editing the Haskell source files, no further setup is needed.
+Just follow the instructions given at <https://github.com/naproche/naproche/blob/master/README.md>.
+In this case, you can ignore the remaining sections on this page.
 
-
-# Haskell IDEs
-
-There are many text editors that can be used as an IDE for Haskell.
-See e.g. <https://wiki.haskell.org/IDEs> for an overview.
-
-Note that many text editory require a *Haskell language server* (*HLS*) to be used as a Haskell IDE.
-If you have set up GHCup, you can easily install different versions of HLS via `ghcup install hls <version>`.
+However, if you want to dive into the development of Naproche's source code, it is highly recommended to set up a Haskell development environment as described at <https://www.haskell.org/get-started/>.
+In this case, you should also read the remaining sections on this page.
 
 
 # Stack
@@ -35,13 +28,12 @@ Note that Isabelle automatically downloads Stack to `$HOME/.isabelle/contrib/sta
 It is highly recommended to use this automatically downloaded version of Stack if you ever have to run Stack (in the context of Naproche) manually.
 
 If you have good reasons to use a different version of Stack though, see <https://docs.haskellstack.org/en/stable/#how-to-install-stack> for installation instructions.
-Note that if you have set up GHCup, you can easily install different versions of Stack via `ghcup install stack <version>`.
 
 
 # Hoogle
 
-[*Hoogle*][hoogle] is a search engine for many standard Haskell libraries.
-Those libraries can be searched by either function name or by (approximate) type signature via Hoogle's web interface:
+[*Hoogle*][hoogle] is a search engine for many Haskell libraries.
+These libraries can be searched by either function name or by (approximate) type signature via Hoogle's web interface:
 <https://hoogle.haskell.org/>
 
 To be able to use Hoogle also on the code base of Naproche, you have to set up a local Hoogle server (via Stack, see [above](#stack)) via the following steps:
@@ -69,7 +61,7 @@ When editing the source code of Naproche, it is highly recommended to equip all 
 See <https://haskell-haddock.readthedocs.io/latest/markup.html> for a guide on how to annotate Haskell code with Haddock.
 
 
-[haskell]: <https://en.wikipedia.org/wiki/Haskell>
+[haskell]: <https://www.haskell.org/>
 [stack]: <https://docs.haskellstack.org/en/stable/>
 [ghcup]: <https://www.haskell.org/ghcup/>
 [hoogle]: <https://hoogle.haskell.org/>
