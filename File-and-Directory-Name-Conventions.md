@@ -47,5 +47,5 @@ If *s* and *t* are equal modulo case-insensitivity, we call *s* and *t* **case-i
 * File, path and namespace conventions on Microsoft Windows:
   <https://learn.microsoft.com/en-us/windows/win32/fileio/naming-a-file>
 
-* Common problems with unrestricted file names on Unix/Linus/POSIX systems:
+* Common problems with unrestricted file names on Unix/Linux/POSIX systems:
   <https://dwheeler.com/essays/fixing-unix-linux-filenames.html>
