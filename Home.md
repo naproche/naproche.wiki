@@ -1,2 +1,1 @@
-This mostly serves as a document for writing down ideas for further development.
-It is very much in flux and many things won't get implemented for a while.
+In this wiki you find information for developing Naproche. It does not contain any documentation for end-users!
