@@ -1,13 +1,12 @@
 Naproche formalizations can be embedded into [LaTeX](https://www.latex-project.org/) documents.
 To this end, Naproche provides two LaTeX packages for typesetting Naproche formalizations in LaTeX:
 
-1. A "beginner-friendly" LaTeX2e-based package (`math/examples/lang/naproche.sty`)
+1. A "beginner-friendly" package (`math/examples/lang/naproche.sty`)
    intended to be used for small example formalizations that
    - do **not** depend on libraries of Naproche formalizations *and*
    - are **not** intended to be converted to interactive HTML.
 
-2. An "advanced" [LaTeX3](https://www.latex-project.org/latex3/)- and
-   [sTeX](https://ctan.org/pkg/stex)-based package (`math/latex/lib/naproche.sty`)
+2. An "advanced" [sTeX](https://ctan.org/pkg/stex)-based package (`math/latex/lib/naproche.sty`)
    intended to be used for larger formalization projects that
    - may depend on libraries of Naproche formalizations *or*
    - are intended to be converted to interactive HTML.
