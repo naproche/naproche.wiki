@@ -25,6 +25,8 @@ via the following links:
 
 Note that downloading all required LaTeX packages during the setup of TeX Live may take some time.
 
+For details and more information about TeX Live see [*The TEX Live Guide*](https://tug.org/texlive/doc/texlive-en/texlive-en.pdf).
+
 Moreover, ensure you are familiar with the content of the following documents:
 
 - [*LaTeX for authors*](https://www.latex-project.org/help/documentation/usrguide.pdf)
