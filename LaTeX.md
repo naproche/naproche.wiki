@@ -29,6 +29,7 @@ Moreover, ensure you are familiar with the content of the following documents:
 
 - [*LaTeX for authors*](https://www.latex-project.org/help/documentation/usrguide.pdf)
 - [*LaTeX for package and class authors*](https://www.latex-project.org/help/documentation/clsguide.pdf)
+- [*How to Package Your LaTeX Package*](https://latex.org.uk/info/dtxtut/dtxtut.pdf)
 
 Before contributing to the "advanced" LaTeX package, also ensure that you are familiar with LaTeX's
 L3 programming layer (expl3). The below list provides some useful references for expl3.
