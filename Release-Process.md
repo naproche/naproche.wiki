@@ -24,7 +24,7 @@ To ensure that the integration of Naproche into Isabelle works smoothly, the fol
 1. The version of Naproche that is considered as the Naproche component of an Isabelle release candidate is the one on the `master` branch of the Naproche repository (<https://github.com/naproche/naproche>) at the state of its latest commit.
 2. Ensure that Naproche is finalized until a couple of days before the release of RC1, which includes:
 
-   - The development of the new Naproche version must be finished, i.e. implementing new features, fixing bugs, providing documentation etc. must be finished until then.
+   - The development of the new Naproche version must be finished, i.e. implementing new features, fixing bugs, providing documentation etc.
    - The following tests must pass:
      ```
      isabelle naproche_build
