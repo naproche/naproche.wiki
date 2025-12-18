@@ -43,4 +43,6 @@ To ensure that the integration of Naproche into Isabelle works smoothly, the fol
 
 # Isabelle Release Schedule History
 
+- Isabelle 2026: <https://sketis.net/2025/plan-for-isabelle2026-october-2026>
+
 - Isabelle 2025-1: <https://sketis.net/2025/plan-for-isabelle2025-1-december-2025>
